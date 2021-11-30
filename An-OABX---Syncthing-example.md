@@ -34,15 +34,26 @@ This example was created on the following problem/goal:
 * Run on Wi-fi
 * Run on specific Wi-fi networks (the Home-WLAN)
 * configure the OABX backup-folder
+  * ![](images/ip_13.jpg)
   * Folder-Type: Send Only
-  * Watch for changes: enabled
   * Versioning: None
 
-![](images/ip_13.jpg)
+
 
 ## remote device
 _here in this case it is a laptop - running Debian (Bullseye)_
-    
+### Syncthing
+* Local Discovery - enabled
+* NAT, Global Discovery, Relaying -  all disabled
+* Run on Wi-fi
+* Run on specific Wi-fi networks (the Home-WLAN)
+* configure the OABX backup-folder
+  * General:
+    ![](images/Folder_Settings_1_General.png)
+  * Folder-Type: Receive Only
+    ![](images/Folder_Settings_3_Advanced.png)
+  * Versioning: None
+    ![](images/Folder_Settings_2_Versioning.png)
 
 
 
