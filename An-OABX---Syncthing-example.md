@@ -22,7 +22,7 @@ This example was created on the following problem/goal:
 
 # Basic setup 
 ## Phone
-### OABX 
+### OABX Facts & Settings
 * around 250 App Backups 
 * system + user apps
 * backup folder on internal storage
