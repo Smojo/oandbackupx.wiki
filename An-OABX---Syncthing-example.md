@@ -28,7 +28,7 @@ This example was created on the following problem/goal:
 * backup folder on internal storage
 * apk and all data-types are included in the backups
 * Number of backup revisions = 1
-### Syncthing
+### Syncthing - Android
 * Local Discovery - enabled
 * NAT, Global Discovery, Relaying -  all disabled
 * Run on Wi-fi
@@ -40,7 +40,7 @@ This example was created on the following problem/goal:
 
 ## remote device
 _here in this case it is a laptop - running Debian (Bullseye)_
-### Syncthing
+### Syncthing - Debian
 * Local Discovery - enabled
 * NAT, Global Discovery, Relaying -  all disabled
 * Run on Wi-fi
