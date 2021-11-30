@@ -33,12 +33,10 @@ This example was created on the following problem/goal:
 * NAT, Global Discovery, Relaying -  all disabled
 * Run on Wi-fi
 * Run on specific Wi-fi networks (the Home-WLAN)
-* configure the OABX backup-folder
+* configure the OABX backup-folder:
   * ![](images/ip_13.jpg)
-  * Folder-Type: Send Only
+  * Folder Type: Send Only
   * Versioning: None
-
-
 
 ## remote device
 _here in this case it is a laptop - running Debian (Bullseye)_
@@ -52,7 +50,7 @@ _here in this case it is a laptop - running Debian (Bullseye)_
     ![](images/Folder_Settings_1_General.png)
   * Folder-Type: Receive Only
     ![](images/Folder_Settings_3_Advanced.png)
-  * Versioning: None
+  * Versioning: No File Versioning
     ![](images/Folder_Settings_2_Versioning.png)
 
 
