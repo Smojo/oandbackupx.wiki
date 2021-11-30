@@ -17,6 +17,8 @@ This example was created on the following problem/goal:
 * unfortunately the OABX backup to the external SD is not working due to SAF restriction with special SD card formats - here ext4
 * due to the last two points the revision count in OABX was set to 1
 * still the OABX backups created on the phone should be saved on a different device (in case the phone is broken or get lost for whatever reason)
+* on the remote device the revision count can be higher >=2
+* all backups should be kept / no time based deleted of older backups (so backups of already deleted )
 
 # Basic setup 
 ## Phone
@@ -35,7 +37,10 @@ This example was created on the following problem/goal:
   * Folder-Type: Send Only
   * Watch for changes: enabled
   * Versioning: None
- * 
+
+
+## remote device
+_here in this case it is a laptop - running Debian (Bullseye)_
     
 
 
