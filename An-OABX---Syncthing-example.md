@@ -38,6 +38,7 @@ This example was created on the following problem/goal:
   * Watch for changes: enabled
   * Versioning: None
 
+file:///tmp/ip_13.jpg
 
 ## remote device
 _here in this case it is a laptop - running Debian (Bullseye)_
